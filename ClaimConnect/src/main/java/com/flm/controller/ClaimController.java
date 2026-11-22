@@ -15,6 +15,9 @@ public class ClaimController {
     public ResponseEntity<ClaimDTO> getDetails(@RequestBody Claim claim){
         ClaimDTO dto; 
     }
+    @PostMapping
+    public ResponseEntity<ClaimDTO> getDetails(@RequestBody Claim claim){
+    }
 
 
 }
