@@ -15,6 +15,12 @@ public class ClaimController {
         System.out.println("data is edited on time");
         System.out.println("it is edited in the main method only");
     }
+
+    @PutMapping("/get/{id}")
+    public ResponseEntity<ClaimDTO> getDetials(@RequestBody Claim claim){
+        System.out.println(" The data I have given is working fine now");
+        System.out.println("all the data is merged and I am getting success and there is no merge conflicts as well");
+    }
     
 
 
