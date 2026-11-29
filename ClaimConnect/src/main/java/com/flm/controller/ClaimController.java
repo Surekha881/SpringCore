@@ -13,6 +13,8 @@ public class ClaimController {
 
     @GetMapping("/get/{id}")
     public ResponseEntity<ClaimDTO> getDetails(@RequestBody Claim claim){
+        System.out.println("data is added and I am doing some work");
+        System.out.println("my data is already lost can you check yours as well");
         ClaimDTO dto; 
     }
 
