@@ -12,7 +12,10 @@ public class ClaimController {
 
     @GetMapping("/get/{id}")
     public ResponseEntity<ClaimDTO> getDetails(@RequestBody CLaim claim){
+        System.out.println("data is edited on time");
+        System.out.println("it is edited in the main method only");
     }
+    
 
 
 }
